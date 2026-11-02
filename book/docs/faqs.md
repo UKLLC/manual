@@ -1,5 +1,5 @@
 # Frequently asked questions
->Last modified: 28 Sep 2026
+>Last modified: 02 Nov 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>Answers to LPS data managers' questions.</strong></div>
 <br>
 More questions and answers will be added as the content of this Manual expands.
@@ -23,8 +23,18 @@ Data ingested into the TRE is changed to csv format. Only attributes, value labe
 
 </details>
 
+<details><summary>Do I need to submit a File 1 every quarter even if there have been no updates to my LPS data since the last submission?</summary>
+
+No, only submit a File 1 if there are new participants, updated addresses, or changes to participants' permissions. If you are not submitting a File 1 during the File 1 window, please confirm this in the MMS by pressing the 'No File 1 Submission' button.
+</details>
+
 ## MMS (Metadata Management System)  
-> coming soon
+
+<details><summary>How do I let UK LLC know that I will not be submitting a File 1?</summary>
+
+You do not need to submit a File 1 if there have been no new participants, and no updates to addresses or participants' permissions since the last File 1 you submitted. Please confirm this by logging into the MMS and clicking the **'No File 1 Submission' button** under 'File 1: Confirm Submission'.
+
+</details>
 
 ## Study Zones  
 > coming soon
