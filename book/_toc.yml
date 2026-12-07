@@ -33,6 +33,15 @@ parts:
               file: docs/ffg_guidance/appendix/c_study_codes.md
     - title: 2) Metadata Management System
       file: docs/mms/mms_intro.md
+      sections:
+        - title: File 1s
+          file: docs/mms/mms_file1.md
+        - title: File 2 upload (single)
+          file: docs/mms/mms_file2_single.md
+        - title: File 2 upload (bulk)
+          file: docs/mms/mms_file2_bulk.md
+        - title: Editing metadata
+          file: docs/mms/mms_edits.md
     - title: 3) Study Zones
       file: docs/studyzones/sz_intro.md
     - title: 4) Applications (coming soon)
