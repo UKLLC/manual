@@ -49,8 +49,14 @@ If there are NO changes to the content of a File 1, there is no requirement to s
 <details><summary>5. Include all participants’ identifiers, with historical variations where available</summary>  
 
 * Once a participant has been included in a File 1 <strong>they should NEVER be removed</strong> from a successive File 1, i.e. the number of rows in File 1 updates should only ever increase or remain stable.  
-* **If a participant withdraws permission for their identifiers to be shared with UK LLC, these variables can be set to NULL, as long as study_id and all permission flags are present.**
+
+* **If a participant withdraws permission for their identifiers to be shared with UK LLC, these variables can be set to NULL, as long as study_id and all permission flags are present.**  
+
+* Participants who joined the study as children must re-consent as adults before they reach the age of 18.  
+If your study includes **participants who enrolled as children** and who have not consented as adults (or are not covered by <a href="https://www.hra.nhs.uk/about-us/committees-and-services/confidentiality-advisory-group/confidential-patient-information-and-regulations/" target="_blank" rel="noopener noreferrer"><b>Section 251</b></a>), please null their identifiers in all File 1 submissions until they have consented to their data being shared with UK LLC.  
+
 * Make sure to retain a 'Current Row' with a STUDY_ID for ALL participants ever included in UK LLC. Where a participant’s status has changed, please create a new row marked 'C' (current) and change the 'row_status' on the old record to 'H' (historical). For more details refer to the [**File 1 specifications**](file1_spec.md).  
+
 * If participants have died between File 1 updates, please continue to allow participants’ data to flow to the UK LLC TRE, unless doing so is in violation of your LPS protocol. Please note that UK LLC does not ask LPS for a status flag, and mortality data comes from linked mortality records where available.
 
 <aside class="admonition danger"><p class="admonition-title">Deleting previously listed participants in a File 1 update will NOT stop their data from flowing.</p>You MUST use permission flags – see point 6 below.</aside>
