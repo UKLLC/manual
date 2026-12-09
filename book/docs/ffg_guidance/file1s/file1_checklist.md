@@ -1,14 +1,13 @@
 # Identifiable Data File (File 1) Checklist
->Last modified: 27 Oct 2026
+>Last modified: 09 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>Updated identifiers (File 1s) and accompanying documentation should be submitted each quarter.</strong></div>
 <br>
 
- The schedule and deadlines for File 1 submission can be found [**here**](../key_dates.md).  
- If no updates are required, please email support@ukllc.ac.uk to confirm this.
+ The schedule and deadlines for File 1 submission can be found [here](../key_dates.md).  
+ If no updates are required, log this in UK LLC's Metadata Management System ([MMS](../../mms/mms_intro.md)).
 
 <aside class="admonition tip"><p class="admonition-title">When preparing a File 1, please work carefully through the list below.</p></aside>
 
->   
 
 ## File 1 (identifiers) requirements:  
 <details>
