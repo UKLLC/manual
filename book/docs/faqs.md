@@ -1,5 +1,5 @@
 # Frequently asked questions
->Last modified: 02 Nov 2026
+>Last modified: 11 Dec 2026
 <div style="background-color: rgba(0, 178, 169, 0.3); padding: 5px; border-radius: 5px;"><strong>Answers to LPS data managers' questions.</strong></div>
 <br>
 More questions and answers will be added as the content of this Manual expands.
@@ -33,11 +33,26 @@ No, only submit a File 1 if there are new participants, updated addresses, or ch
 <details><summary>How do I let UK LLC know that I will not be submitting a File 1?</summary>
 
 You do not need to submit a File 1 if there have been no new participants, and no updates to addresses or participants' permissions since the last File 1 you submitted. Please confirm this by logging into the MMS and clicking the **'No File 1 Submission' button** under 'File 1: Confirm Submission'.
-
 </details>
 
 ## Study Zones  
 > coming soon
 
 ## Applications
-> coming soon
+> coming soon  
+
+## Access to linked data
+
+<big>**Admin data (HMRC and DWP)**</big>
+<details><summary>How did UK LLC decide on the membership of its Early Adopter Group (EAG)? </summary>  
+
+ UK LLC didn't establish explicit membership criteria for the EAG, although the group's initial remit was transparent and communicated via the UK LLC Vanguard group. The aim of the EAG is to help UK LLC write good documentation and derive variables from the HMRC and DWP data. Since the EAG's initial launch, its remit and membership has become less well-defined. In the future, if comparable groups are set up by UK LLC, we will establish clearer rules and terms of reference before inviting membership. Any queries about EAG membership should be sent to: [info@ukllc.ac.uk](mailto:info@ukllc.ac.uk).
+</details>
+<br>
+
+<big>**Health data**</big>  
+No FAQs yet
+
+<big>**Place-based data**</big>  
+No FAQs yet
+
